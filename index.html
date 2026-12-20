@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osama Mobile Store</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      color: #222;
+    }
+    header {
+      background: #101b35;
+      color: white;
+      padding: 24px;
+      text-align: center;
+    }
+    nav {
+      background: #1c2c50;
+      padding: 14px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 12px;
+    }
+    .hero {
+      padding: 55px 20px;
+      text-align: center;
+      background: #e7edff;
+    }
+    .hero h2 { font-size: 32px; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 18px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px #0001;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+    }
+    .price {
+      color: #087b48;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    button {
+      background: #101b35;
+      color: white;
+      border: 0;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    footer {
+      background: #101b35;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>OSAMA MOBILE STORE</h1>
+  <p>Your Trusted Mobile Accessories Store</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to Osama Mobile Store</h2>
+  <p>Explore quality mobile accessories at great prices.</p>
+  <a href="#products"><button>Shop Now</button></a>
+</section>
+
+<section id="products">
+  <h2 style="text-align:center">Our Products</h2>
+  <div class="products">
+
+    <div class="card">
+      <img src="https://placehold.co/400x300?text=Charger" alt="Mobile Charger">
+      <h3>Fast Mobile Charger</h3>
+      <p class="price">Rs. 1,500</p>
+      <button onclick="order('Fast Mobile Charger')">Order Now</button>
+    </div>
+
+    <div class="card">
+      <img src="https://placehold.co/400x300?text=Earbuds" alt="Wireless Earbuds">
+      <h3>Wireless Earbuds</h3>
+      <p class="price">Rs. 2,500</p>
+      <button onclick="order('Wireless Earbuds')">Order Now</button>
+    </div>
+
+    <div class="card">
+      <img src="https://placehold.co/400x300?text=Headphones" alt="Headphones">
+      <h3>Headphones</h3>
+      <p class="price">Rs. 3,000</p>
+      <button onclick="order('Headphones')">Order Now</button>
+    </div>
+
+  </div>
+</section>
+
+<footer id="contact">
+  <h3>Contact Osama Mobile Store</h3>
+  <p>Thank you for visiting our store!</p>
+</footer>
+
+<script>
+  function order(product) {
+    alert("You selected: " + product + ". Contact our store to order.");
+  }
+</script>
+
+</body>
+</html>
